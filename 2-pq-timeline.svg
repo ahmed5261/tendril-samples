@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1730" viewBox="0 0 2400 1730">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:"DejaVu Sans",Arial,Helvetica,sans-serif;}</style>
+<text x="48.0" y="70.0" font-size="38" fill="#181c24" text-anchor="start" font-weight="bold">Post-quantum migration: what bank core ledger vendors have said</text>
+<text x="48.0" y="112.0" font-size="21" fill="#6e7684" text-anchor="start">Public statements on moving to post-quantum cryptography, checked 9 December 2026. “No date published” means no public statement was found in the sources searched, not that work has stopped.</text>
+<circle cx="48" cy="170" r="9" fill="#1b8a5a"/>
+<text x="74.0" y="177.0" font-size="20" fill="#181c24" text-anchor="start">Live in production (shipped release)</text>
+<polygon points="479.5078125,160 489.5078125,170 479.5078125,180 469.5078125,170" fill="#1f5fa8"/>
+<text x="505.5" y="177.0" font-size="20" fill="#181c24" text-anchor="start">Dated target</text>
+<circle cx="679.1875" cy="170" r="9" fill="none" stroke="#b8791f" stroke-width="3"/>
+<text x="705.2" y="177.0" font-size="20" fill="#181c24" text-anchor="start">Pilot or proposal</text>
+<line x1="899.0625" y1="170" x2="929.0625" y2="170" stroke="#9aa3af" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="939.1" y="177.0" font-size="20" fill="#181c24" text-anchor="start">No date published</text>
+<line x1="560.0" y1="200" x2="560.0" y2="1690" stroke="#e2e6ec" stroke-width="1"/>
+<text x="560.0" y="216.0" font-size="19" fill="#6e7684" text-anchor="middle">2026</text>
+<line x1="662.0" y1="200" x2="662.0" y2="1690" stroke="#e2e6ec" stroke-width="1"/>
+<text x="662.0" y="216.0" font-size="19" fill="#6e7684" text-anchor="middle">2027</text>
+<line x1="764.0" y1="200" x2="764.0" y2="1690" stroke="#e2e6ec" stroke-width="1"/>
+<text x="764.0" y="216.0" font-size="19" fill="#6e7684" text-anchor="middle">2028</text>
+<line x1="866.0" y1="200" x2="866.0" y2="1690" stroke="#e2e6ec" stroke-width="1"/>
+<text x="866.0" y="216.0" font-size="19" fill="#6e7684" text-anchor="middle">2029</text>
+<line x1="968.0" y1="200" x2="968.0" y2="1690" stroke="#e2e6ec" stroke-width="1"/>
+<text x="968.0" y="216.0" font-size="19" fill="#6e7684" text-anchor="middle">2030</text>
+<line x1="1070.0" y1="200" x2="1070.0" y2="1690" stroke="#e2e6ec" stroke-width="1"/>
+<text x="1070.0" y="216.0" font-size="19" fill="#6e7684" text-anchor="middle">2031</text>
+<line x1="1172.0" y1="200" x2="1172.0" y2="1690" stroke="#e2e6ec" stroke-width="1"/>
+<text x="1172.0" y="216.0" font-size="19" fill="#6e7684" text-anchor="middle">2032</text>
+<line x1="1274.0" y1="200" x2="1274.0" y2="1690" stroke="#e2e6ec" stroke-width="1"/>
+<text x="1274.0" y="216.0" font-size="19" fill="#6e7684" text-anchor="middle">2033</text>
+<line x1="1376.0" y1="200" x2="1376.0" y2="1690" stroke="#e2e6ec" stroke-width="1"/>
+<text x="1376.0" y="216.0" font-size="19" fill="#6e7684" text-anchor="middle">2034</text>
+<line x1="1478.0" y1="200" x2="1478.0" y2="1690" stroke="#e2e6ec" stroke-width="1"/>
+<text x="1478.0" y="216.0" font-size="19" fill="#6e7684" text-anchor="middle">2035</text>
+<rect x="40" y="288" width="2312" height="38" fill="#f2f4f7"/>
+<text x="56.0" y="318.0" font-size="23" fill="#181c24" text-anchor="start" font-weight="bold">LEGACY CORES</text>
+<text x="500.0" y="375.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">SAP</text>
+<line x1="560" y1="382" x2="1580" y2="382" stroke="#e2e6ec" stroke-width="1"/>
+<line x1="655.9" y1="368" x2="866.0" y2="368" stroke="#aabed6" stroke-width="3"/>
+<polygon points="866.0,358 876.0,368 866.0,378 856.0,368" fill="#1f5fa8"/>
+<text x="866.0" y="346.0" font-size="19" fill="#1f5fa8" text-anchor="middle" font-weight="bold">2029</text>
+<text x="1620.0" y="362.0" font-size="20" fill="#181c24">SAP </text>
+<text x="1665.2" y="362.0" font-size="20" fill="#181c24">targets </text>
+<text x="1742.8" y="362.0" font-size="20" fill="#181c24">post-quantum </text>
+<text x="1889.9" y="362.0" font-size="20" fill="#181c24">readiness </text>
+<text x="1992.7" y="362.0" font-size="20" fill="#181c24">across </text>
+<text x="2063.1" y="362.0" font-size="20" fill="#181c24">products, </text>
+<text x="2163.2" y="362.0" font-size="20" fill="#181c24">services </text>
+<text x="2251.6" y="362.0" font-size="20" fill="#181c24">and </text>
+<text x="1620.0" y="388.0" font-size="20" fill="#181c24">infrastructure </text>
+<text x="1762.9" y="388.0" font-size="20" fill="#181c24">by </text>
+<text x="1793.8" y="388.0" font-size="20" fill="#181c24"></text>
+<text x="1793.8" y="388.0" font-size="20" fill="#181c24" font-weight="bold">2029</text>
+<text x="1849.5" y="388.0" font-size="20" fill="#181c24"> </text>
+<text x="1855.8" y="388.0" font-size="20" fill="#181c24">(SAP </text>
+<text x="1908.8" y="388.0" font-size="20" fill="#181c24">FAQ, </text>
+<text x="1960.2" y="388.0" font-size="20" fill="#181c24">5 </text>
+<text x="1979.3" y="388.0" font-size="20" fill="#181c24">Oct </text>
+<text x="2020.3" y="388.0" font-size="20" fill="#181c24">2026)</text>
+<text x="500.0" y="441.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">Jack Henry</text>
+<line x1="560" y1="448" x2="1580" y2="448" stroke="#e2e6ec" stroke-width="1"/>
+<line x1="655.9" y1="434" x2="968.0" y2="434" stroke="#aabed6" stroke-width="3"/>
+<rect x="968.0" y="425" width="510.0" height="18" rx="9" fill="#1f5fa8"/>
+<text x="1223.0" y="414.0" font-size="19" fill="#1f5fa8" text-anchor="middle" font-weight="bold">2030–2035</text>
+<text x="1620.0" y="428.0" font-size="20" fill="#181c24">Management: </text>
+<text x="1764.9" y="428.0" font-size="20" fill="#181c24">quantum </text>
+<text x="1861.5" y="428.0" font-size="20" fill="#181c24">risk </text>
+<text x="1903.7" y="428.0" font-size="20" fill="#181c24">not </text>
+<text x="1942.8" y="428.0" font-size="20" fill="#181c24">expected </text>
+<text x="2041.8" y="428.0" font-size="20" fill="#181c24">to </text>
+<text x="2068.2" y="428.0" font-size="20" fill="#181c24">change </text>
+<text x="2148.2" y="428.0" font-size="20" fill="#181c24">existing </text>
+<text x="2233.1" y="428.0" font-size="20" fill="#181c24"></text>
+<text x="1620.0" y="454.0" font-size="20" fill="#181c24" font-weight="bold">2030–2035</text>
+<text x="1741.3" y="454.0" font-size="20" fill="#181c24"> </text>
+<text x="1747.7" y="454.0" font-size="20" fill="#181c24">readiness </text>
+<text x="1850.5" y="454.0" font-size="20" fill="#181c24">timelines </text>
+<text x="1948.5" y="454.0" font-size="20" fill="#181c24">(investor </text>
+<text x="2043.8" y="454.0" font-size="20" fill="#181c24">call, </text>
+<text x="2090.9" y="454.0" font-size="20" fill="#181c24">8 </text>
+<text x="2110.0" y="454.0" font-size="20" fill="#181c24">Dec </text>
+<text x="2155.0" y="454.0" font-size="20" fill="#181c24">2026)</text>
+<text x="500.0" y="507.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">Oracle FLEXCUBE</text>
+<line x1="560" y1="514" x2="1580" y2="514" stroke="#9aa3af" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1620.0" y="494.0" font-size="20" fill="#181c24">No </text>
+<text x="1653.6" y="494.0" font-size="20" fill="#181c24">PQC </text>
+<text x="1701.7" y="494.0" font-size="20" fill="#181c24">date </text>
+<text x="1753.1" y="494.0" font-size="20" fill="#181c24">in </text>
+<text x="1777.7" y="494.0" font-size="20" fill="#181c24">FLEXCUBE </text>
+<text x="1886.6" y="494.0" font-size="20" fill="#181c24">security </text>
+<text x="1972.8" y="494.0" font-size="20" fill="#181c24">guides </text>
+<text x="2045.5" y="494.0" font-size="20" fill="#181c24">(9 </text>
+<text x="2072.4" y="494.0" font-size="20" fill="#181c24">Dec </text>
+<text x="2117.5" y="494.0" font-size="20" fill="#181c24">2026); </text>
+<text x="2189.3" y="494.0" font-size="20" fill="#181c24">Oracle </text>
+<text x="1620.0" y="520.0" font-size="20" fill="#181c24">Database </text>
+<text x="1721.8" y="520.0" font-size="20" fill="#181c24">is </text>
+<text x="1744.1" y="520.0" font-size="20" fill="#181c24">a </text>
+<text x="1762.8" y="520.0" font-size="20" fill="#181c24">separate </text>
+<text x="1857.4" y="520.0" font-size="20" fill="#181c24">row, </text>
+<text x="1906.5" y="520.0" font-size="20" fill="#181c24">below</text>
+<text x="500.0" y="573.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">FIS</text>
+<line x1="560" y1="580" x2="1580" y2="580" stroke="#9aa3af" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1620.0" y="560.0" font-size="20" fill="#181c24">No </text>
+<text x="1653.6" y="560.0" font-size="20" fill="#181c24">public </text>
+<text x="1720.1" y="560.0" font-size="20" fill="#181c24">PQC </text>
+<text x="1768.2" y="560.0" font-size="20" fill="#181c24">statement </text>
+<text x="1877.6" y="560.0" font-size="20" fill="#181c24">found </text>
+<text x="1941.3" y="560.0" font-size="20" fill="#181c24">in </text>
+<text x="1965.9" y="560.0" font-size="20" fill="#181c24">the </text>
+<text x="2005.0" y="560.0" font-size="20" fill="#181c24">sources </text>
+<text x="2088.2" y="560.0" font-size="20" fill="#181c24">searched </text>
+<text x="2186.1" y="560.0" font-size="20" fill="#181c24">(9 </text>
+<text x="2213.0" y="560.0" font-size="20" fill="#181c24">Dec </text>
+<text x="2258.0" y="560.0" font-size="20" fill="#181c24">2026)</text>
+<text x="500.0" y="639.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">Fiserv</text>
+<line x1="560" y1="646" x2="1580" y2="646" stroke="#9aa3af" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1620.0" y="626.0" font-size="20" fill="#181c24">Markets </text>
+<text x="1705.5" y="626.0" font-size="20" fill="#181c24">“quantum-ready </text>
+<text x="1876.7" y="626.0" font-size="20" fill="#181c24">protection” </text>
+<text x="1994.5" y="626.0" font-size="20" fill="#181c24">through </text>
+<text x="2079.5" y="626.0" font-size="20" fill="#181c24">Encryption </text>
+<text x="2193.2" y="626.0" font-size="20" fill="#181c24">as </text>
+<text x="2222.2" y="626.0" font-size="20" fill="#181c24">a </text>
+<text x="2240.9" y="626.0" font-size="20" fill="#181c24">Service </text>
+<text x="2321.1" y="626.0" font-size="20" fill="#181c24">(8 </text>
+<text x="1620.0" y="652.0" font-size="20" fill="#181c24">Apr </text>
+<text x="1661.0" y="652.0" font-size="20" fill="#181c24">2026); </text>
+<text x="1732.8" y="652.0" font-size="20" fill="#181c24">no </text>
+<text x="1764.0" y="652.0" font-size="20" fill="#181c24">dated </text>
+<text x="1828.2" y="652.0" font-size="20" fill="#181c24">plan</text>
+<text x="500.0" y="705.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">Temenos</text>
+<line x1="560" y1="712" x2="1580" y2="712" stroke="#9aa3af" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1620.0" y="692.0" font-size="20" fill="#181c24">2026 </text>
+<text x="1677.3" y="692.0" font-size="20" fill="#181c24">Trends </text>
+<text x="1748.8" y="692.0" font-size="20" fill="#181c24">Report </text>
+<text x="1821.5" y="692.0" font-size="20" fill="#181c24">discusses </text>
+<text x="1923.7" y="692.0" font-size="20" fill="#181c24">quantum </text>
+<text x="2020.4" y="692.0" font-size="20" fill="#181c24">risk; </text>
+<text x="2069.3" y="692.0" font-size="20" fill="#181c24">no </text>
+<text x="2100.6" y="692.0" font-size="20" fill="#181c24">migration </text>
+<text x="2203.5" y="692.0" font-size="20" fill="#181c24">date </text>
+<text x="2254.9" y="692.0" font-size="20" fill="#181c24">found</text>
+<text x="500.0" y="771.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">Finastra</text>
+<line x1="560" y1="778" x2="1580" y2="778" stroke="#9aa3af" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1620.0" y="758.0" font-size="20" fill="#181c24">No </text>
+<text x="1653.6" y="758.0" font-size="20" fill="#181c24">public </text>
+<text x="1720.1" y="758.0" font-size="20" fill="#181c24">PQC </text>
+<text x="1768.2" y="758.0" font-size="20" fill="#181c24">statement </text>
+<text x="1877.6" y="758.0" font-size="20" fill="#181c24">found </text>
+<text x="1941.3" y="758.0" font-size="20" fill="#181c24">in </text>
+<text x="1965.9" y="758.0" font-size="20" fill="#181c24">the </text>
+<text x="2005.0" y="758.0" font-size="20" fill="#181c24">sources </text>
+<text x="2088.2" y="758.0" font-size="20" fill="#181c24">searched </text>
+<text x="2186.1" y="758.0" font-size="20" fill="#181c24">(9 </text>
+<text x="2213.0" y="758.0" font-size="20" fill="#181c24">Dec </text>
+<text x="2258.0" y="758.0" font-size="20" fill="#181c24">2026)</text>
+<text x="500.0" y="837.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">Infosys Finacle</text>
+<line x1="560" y1="844" x2="1580" y2="844" stroke="#e2e6ec" stroke-width="1"/>
+<circle cx="681.9" cy="830" r="9" fill="none" stroke="#b8791f" stroke-width="3"/>
+<text x="1620.0" y="824.0" font-size="20" fill="#181c24">Finacle </text>
+<text x="1695.8" y="824.0" font-size="20" fill="#181c24">leaders </text>
+<text x="1775.9" y="824.0" font-size="20" fill="#181c24">published </text>
+<text x="1879.5" y="824.0" font-size="20" fill="#181c24">PQC </text>
+<text x="1927.7" y="824.0" font-size="20" fill="#181c24">guidance </text>
+<text x="2025.9" y="824.0" font-size="20" fill="#181c24">(29 </text>
+<text x="2065.5" y="824.0" font-size="20" fill="#181c24">Sep </text>
+<text x="2109.6" y="824.0" font-size="20" fill="#181c24">2026); </text>
+<text x="2181.4" y="824.0" font-size="20" fill="#181c24">no </text>
+<text x="2212.6" y="824.0" font-size="20" fill="#181c24">product </text>
+<text x="2295.9" y="824.0" font-size="20" fill="#181c24">date</text>
+<text x="500.0" y="903.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">TCS BaNCS</text>
+<line x1="560" y1="910" x2="1580" y2="910" stroke="#e2e6ec" stroke-width="1"/>
+<circle cx="681.9" cy="896" r="9" fill="none" stroke="#b8791f" stroke-width="3"/>
+<text x="1620.0" y="890.0" font-size="20" fill="#181c24">TCS </text>
+<text x="1664.1" y="890.0" font-size="20" fill="#181c24">Research </text>
+<text x="1762.2" y="890.0" font-size="20" fill="#181c24">published </text>
+<text x="1865.8" y="890.0" font-size="20" fill="#181c24">a </text>
+<text x="1884.4" y="890.0" font-size="20" fill="#181c24">PQC </text>
+<text x="1932.6" y="890.0" font-size="20" fill="#181c24">guidance </text>
+<text x="2030.8" y="890.0" font-size="20" fill="#181c24">paper </text>
+<text x="2095.3" y="890.0" font-size="20" fill="#181c24">(27 </text>
+<text x="2135.0" y="890.0" font-size="20" fill="#181c24">Jan </text>
+<text x="2172.2" y="890.0" font-size="20" fill="#181c24">2026); </text>
+<text x="2244.0" y="890.0" font-size="20" fill="#181c24">no </text>
+<text x="2275.2" y="890.0" font-size="20" fill="#181c24">BaNCS </text>
+<text x="1620.0" y="916.0" font-size="20" fill="#181c24">date</text>
+<rect x="40" y="928" width="2312" height="38" fill="#f2f4f7"/>
+<text x="56.0" y="958.0" font-size="23" fill="#181c24" text-anchor="start" font-weight="bold">CLOUD-NATIVE CORES</text>
+<text x="500.0" y="1015.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">Thought Machine</text>
+<line x1="560" y1="1022" x2="1580" y2="1022" stroke="#9aa3af" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1620.0" y="1002.0" font-size="20" fill="#181c24">No </text>
+<text x="1653.6" y="1002.0" font-size="20" fill="#181c24">public </text>
+<text x="1720.1" y="1002.0" font-size="20" fill="#181c24">PQC </text>
+<text x="1768.2" y="1002.0" font-size="20" fill="#181c24">statement </text>
+<text x="1877.6" y="1002.0" font-size="20" fill="#181c24">found </text>
+<text x="1941.3" y="1002.0" font-size="20" fill="#181c24">in </text>
+<text x="1965.9" y="1002.0" font-size="20" fill="#181c24">the </text>
+<text x="2005.0" y="1002.0" font-size="20" fill="#181c24">sources </text>
+<text x="2088.2" y="1002.0" font-size="20" fill="#181c24">searched </text>
+<text x="2186.1" y="1002.0" font-size="20" fill="#181c24">(9 </text>
+<text x="2213.0" y="1002.0" font-size="20" fill="#181c24">Dec </text>
+<text x="2258.0" y="1002.0" font-size="20" fill="#181c24">2026)</text>
+<text x="500.0" y="1081.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">Mambu</text>
+<line x1="560" y1="1088" x2="1580" y2="1088" stroke="#9aa3af" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1620.0" y="1068.0" font-size="20" fill="#181c24">No </text>
+<text x="1653.6" y="1068.0" font-size="20" fill="#181c24">public </text>
+<text x="1720.1" y="1068.0" font-size="20" fill="#181c24">PQC </text>
+<text x="1768.2" y="1068.0" font-size="20" fill="#181c24">statement </text>
+<text x="1877.6" y="1068.0" font-size="20" fill="#181c24">found </text>
+<text x="1941.3" y="1068.0" font-size="20" fill="#181c24">in </text>
+<text x="1965.9" y="1068.0" font-size="20" fill="#181c24">the </text>
+<text x="2005.0" y="1068.0" font-size="20" fill="#181c24">sources </text>
+<text x="2088.2" y="1068.0" font-size="20" fill="#181c24">searched </text>
+<text x="2186.1" y="1068.0" font-size="20" fill="#181c24">(9 </text>
+<text x="2213.0" y="1068.0" font-size="20" fill="#181c24">Dec </text>
+<text x="2258.0" y="1068.0" font-size="20" fill="#181c24">2026)</text>
+<text x="500.0" y="1147.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">10x Banking</text>
+<line x1="560" y1="1154" x2="1580" y2="1154" stroke="#9aa3af" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1620.0" y="1134.0" font-size="20" fill="#181c24">No </text>
+<text x="1653.6" y="1134.0" font-size="20" fill="#181c24">public </text>
+<text x="1720.1" y="1134.0" font-size="20" fill="#181c24">PQC </text>
+<text x="1768.2" y="1134.0" font-size="20" fill="#181c24">statement </text>
+<text x="1877.6" y="1134.0" font-size="20" fill="#181c24">found </text>
+<text x="1941.3" y="1134.0" font-size="20" fill="#181c24">in </text>
+<text x="1965.9" y="1134.0" font-size="20" fill="#181c24">the </text>
+<text x="2005.0" y="1134.0" font-size="20" fill="#181c24">sources </text>
+<text x="2088.2" y="1134.0" font-size="20" fill="#181c24">searched </text>
+<text x="2186.1" y="1134.0" font-size="20" fill="#181c24">(9 </text>
+<text x="2213.0" y="1134.0" font-size="20" fill="#181c24">Dec </text>
+<text x="2258.0" y="1134.0" font-size="20" fill="#181c24">2026)</text>
+<text x="500.0" y="1213.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">Avaloq</text>
+<line x1="560" y1="1220" x2="1580" y2="1220" stroke="#9aa3af" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1620.0" y="1200.0" font-size="20" fill="#181c24">No </text>
+<text x="1653.6" y="1200.0" font-size="20" fill="#181c24">public </text>
+<text x="1720.1" y="1200.0" font-size="20" fill="#181c24">PQC </text>
+<text x="1768.2" y="1200.0" font-size="20" fill="#181c24">statement </text>
+<text x="1877.6" y="1200.0" font-size="20" fill="#181c24">found </text>
+<text x="1941.3" y="1200.0" font-size="20" fill="#181c24">in </text>
+<text x="1965.9" y="1200.0" font-size="20" fill="#181c24">the </text>
+<text x="2005.0" y="1200.0" font-size="20" fill="#181c24">sources </text>
+<text x="2088.2" y="1200.0" font-size="20" fill="#181c24">searched </text>
+<text x="2186.1" y="1200.0" font-size="20" fill="#181c24">(9 </text>
+<text x="2213.0" y="1200.0" font-size="20" fill="#181c24">Dec </text>
+<text x="2258.0" y="1200.0" font-size="20" fill="#181c24">2026)</text>
+<text x="500.0" y="1279.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">Sopra Banking</text>
+<line x1="560" y1="1286" x2="1580" y2="1286" stroke="#9aa3af" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1620.0" y="1266.0" font-size="20" fill="#181c24">No </text>
+<text x="1653.6" y="1266.0" font-size="20" fill="#181c24">public </text>
+<text x="1720.1" y="1266.0" font-size="20" fill="#181c24">PQC </text>
+<text x="1768.2" y="1266.0" font-size="20" fill="#181c24">statement </text>
+<text x="1877.6" y="1266.0" font-size="20" fill="#181c24">found </text>
+<text x="1941.3" y="1266.0" font-size="20" fill="#181c24">in </text>
+<text x="1965.9" y="1266.0" font-size="20" fill="#181c24">the </text>
+<text x="2005.0" y="1266.0" font-size="20" fill="#181c24">sources </text>
+<text x="2088.2" y="1266.0" font-size="20" fill="#181c24">searched </text>
+<text x="2186.1" y="1266.0" font-size="20" fill="#181c24">(9 </text>
+<text x="2213.0" y="1266.0" font-size="20" fill="#181c24">Dec </text>
+<text x="2258.0" y="1266.0" font-size="20" fill="#181c24">2026)</text>
+<rect x="40" y="1304" width="2312" height="38" fill="#f2f4f7"/>
+<text x="56.0" y="1334.0" font-size="23" fill="#181c24" text-anchor="start" font-weight="bold">INFRASTRUCTURE MOST CORES RUN ON</text>
+<text x="500.0" y="1391.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">IBM Z</text>
+<line x1="560" y1="1398" x2="1580" y2="1398" stroke="#e2e6ec" stroke-width="1"/>
+<line x1="655.9" y1="1384" x2="866.0" y2="1384" stroke="#aabed6" stroke-width="3"/>
+<polygon points="662.0,1374 672.0,1384 662.0,1394 652.0,1384" fill="#1f5fa8"/>
+<text x="662.0" y="1362.0" font-size="19" fill="#1f5fa8" text-anchor="middle" font-weight="bold">2027</text>
+<polygon points="866.0,1374 876.0,1384 866.0,1394 856.0,1384" fill="#1f5fa8"/>
+<text x="866.0" y="1362.0" font-size="19" fill="#1f5fa8" text-anchor="middle" font-weight="bold">2029</text>
+<text x="1620.0" y="1378.0" font-size="20" fill="#181c24">IBM’s </text>
+<text x="1680.0" y="1378.0" font-size="20" fill="#181c24">own </text>
+<text x="1727.6" y="1378.0" font-size="20" fill="#181c24">waves, </text>
+<text x="1803.5" y="1378.0" font-size="20" fill="#181c24">not </text>
+<text x="1842.7" y="1378.0" font-size="20" fill="#181c24">a </text>
+<text x="1861.3" y="1378.0" font-size="20" fill="#181c24">z17 </text>
+<text x="1903.6" y="1378.0" font-size="20" fill="#181c24">date: </text>
+<text x="1961.8" y="1378.0" font-size="20" fill="#181c24">in-transit </text>
+<text x="2058.4" y="1378.0" font-size="20" fill="#181c24">key </text>
+<text x="2099.8" y="1378.0" font-size="20" fill="#181c24">exchange </text>
+<text x="2203.2" y="1378.0" font-size="20" fill="#181c24"></text>
+<text x="2203.2" y="1378.0" font-size="20" fill="#181c24" font-weight="bold">2027</text>
+<text x="2258.9" y="1378.0" font-size="20" fill="#181c24">; </text>
+<text x="2272.0" y="1378.0" font-size="20" fill="#181c24">stored </text>
+<text x="1620.0" y="1404.0" font-size="20" fill="#181c24">data </text>
+<text x="1671.4" y="1404.0" font-size="20" fill="#181c24">through </text>
+<text x="1756.4" y="1404.0" font-size="20" fill="#181c24">2028; </text>
+<text x="1820.4" y="1404.0" font-size="20" fill="#181c24">identity </text>
+<text x="1903.1" y="1404.0" font-size="20" fill="#181c24">from </text>
+<text x="1956.0" y="1404.0" font-size="20" fill="#181c24">2028; </text>
+<text x="2020.0" y="1404.0" font-size="20" fill="#181c24">target </text>
+<text x="2087.1" y="1404.0" font-size="20" fill="#181c24"></text>
+<text x="2087.1" y="1404.0" font-size="20" fill="#181c24" font-weight="bold">2029</text>
+<text x="500.0" y="1457.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">Oracle Database</text>
+<line x1="560" y1="1464" x2="1580" y2="1464" stroke="#e2e6ec" stroke-width="1"/>
+<line x1="655.9" y1="1450" x2="613.0" y2="1450" stroke="#aabed6" stroke-width="3"/>
+<circle cx="613.0" cy="1450" r="9" fill="#1b8a5a"/>
+<text x="613.0" y="1428.0" font-size="19" fill="#1b8a5a" text-anchor="middle" font-weight="bold">Jul 2026</text>
+<text x="1620.0" y="1444.0" font-size="20" fill="#181c24">PQC </text>
+<text x="1668.1" y="1444.0" font-size="20" fill="#181c24">key </text>
+<text x="1709.5" y="1444.0" font-size="20" fill="#181c24">exchange </text>
+<text x="1812.9" y="1444.0" font-size="20" fill="#181c24">shipped </text>
+<text x="1898.3" y="1444.0" font-size="20" fill="#181c24">in </text>
+<text x="1922.9" y="1444.0" font-size="20" fill="#181c24">26ai </text>
+<text x="1972.5" y="1444.0" font-size="20" fill="#181c24">and </text>
+<text x="2016.5" y="1444.0" font-size="20" fill="#181c24">19c </text>
+<text x="2059.4" y="1444.0" font-size="20" fill="#181c24">RU </text>
+<text x="2094.2" y="1444.0" font-size="20" fill="#181c24">19.32 </text>
+<text x="2157.9" y="1444.0" font-size="20" fill="#181c24">(</text>
+<text x="2165.7" y="1444.0" font-size="20" fill="#181c24" font-weight="bold">Jul </text>
+<text x="2201.2" y="1444.0" font-size="20" fill="#181c24" font-weight="bold">2026</text>
+<text x="2256.8" y="1444.0" font-size="20" fill="#181c24">); </text>
+<text x="1620.0" y="1470.0" font-size="20" fill="#181c24">customer </text>
+<text x="1720.6" y="1470.0" font-size="20" fill="#181c24">deployments </text>
+<text x="1857.0" y="1470.0" font-size="20" fill="#181c24">not </text>
+<text x="1896.1" y="1470.0" font-size="20" fill="#181c24">verified</text>
+<rect x="40" y="1482" width="2312" height="38" fill="#f2f4f7"/>
+<text x="56.0" y="1512.0" font-size="23" fill="#181c24" text-anchor="start" font-weight="bold">REGULATOR CONTEXT</text>
+<text x="500.0" y="1569.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">NIST IR 8547</text>
+<line x1="560" y1="1576" x2="1580" y2="1576" stroke="#e2e6ec" stroke-width="1"/>
+<line x1="655.9" y1="1562" x2="1478.0" y2="1562" stroke="#aabed6" stroke-width="3"/>
+<polygon points="968.0,1552 978.0,1562 968.0,1572 958.0,1562" fill="#1f5fa8"/>
+<text x="968.0" y="1540.0" font-size="19" fill="#1f5fa8" text-anchor="middle" font-weight="bold">2030</text>
+<polygon points="1478.0,1552 1488.0,1562 1478.0,1572 1468.0,1562" fill="#1f5fa8"/>
+<text x="1478.0" y="1540.0" font-size="19" fill="#1f5fa8" text-anchor="middle" font-weight="bold">2035</text>
+<text x="1620.0" y="1556.0" font-size="20" fill="#181c24">NIST </text>
+<text x="1672.1" y="1556.0" font-size="20" fill="#181c24">milestones: </text>
+<text x="1794.0" y="1556.0" font-size="20" fill="#181c24">deprecate </text>
+<text x="1901.6" y="1556.0" font-size="20" fill="#181c24">quantum-vulnerable </text>
+<text x="2111.0" y="1556.0" font-size="20" fill="#181c24">algorithms </text>
+<text x="2224.4" y="1556.0" font-size="20" fill="#181c24">after </text>
+<text x="2278.0" y="1556.0" font-size="20" fill="#181c24"></text>
+<text x="2278.0" y="1556.0" font-size="20" fill="#181c24" font-weight="bold">2030</text>
+<text x="2333.7" y="1556.0" font-size="20" fill="#181c24">, </text>
+<text x="1620.0" y="1582.0" font-size="20" fill="#181c24">disallow </text>
+<text x="1707.0" y="1582.0" font-size="20" fill="#181c24">after </text>
+<text x="1760.7" y="1582.0" font-size="20" fill="#181c24"></text>
+<text x="1760.7" y="1582.0" font-size="20" fill="#181c24" font-weight="bold">2035</text>
+<text x="1816.3" y="1582.0" font-size="20" fill="#181c24"> </text>
+<text x="1822.7" y="1582.0" font-size="20" fill="#181c24">(IR </text>
+<text x="1856.6" y="1582.0" font-size="20" fill="#181c24">8547, </text>
+<text x="1920.3" y="1582.0" font-size="20" fill="#181c24">Oct </text>
+<text x="1961.2" y="1582.0" font-size="20" fill="#181c24">2026)</text>
+<text x="500.0" y="1635.0" font-size="22" fill="#181c24" text-anchor="end" font-weight="bold">EO 14412 + OMB M-26-15</text>
+<line x1="560" y1="1642" x2="1580" y2="1642" stroke="#e2e6ec" stroke-width="1"/>
+<line x1="655.9" y1="1628" x2="1070.0" y2="1628" stroke="#aabed6" stroke-width="3"/>
+<polygon points="968.0,1618 978.0,1628 968.0,1638 958.0,1628" fill="#1f5fa8"/>
+<text x="968.0" y="1606.0" font-size="19" fill="#1f5fa8" text-anchor="middle" font-weight="bold">2030</text>
+<polygon points="1070.0,1618 1080.0,1628 1070.0,1638 1060.0,1628" fill="#1f5fa8"/>
+<text x="1070.0" y="1606.0" font-size="19" fill="#1f5fa8" text-anchor="middle" font-weight="bold">2031</text>
+<text x="1620.0" y="1622.0" font-size="20" fill="#181c24">US </text>
+<text x="1653.7" y="1622.0" font-size="20" fill="#181c24">federal </text>
+<text x="1730.4" y="1622.0" font-size="20" fill="#181c24">high-value </text>
+<text x="1841.7" y="1622.0" font-size="20" fill="#181c24">and </text>
+<text x="1885.7" y="1622.0" font-size="20" fill="#181c24">high-impact </text>
+<text x="2011.7" y="1622.0" font-size="20" fill="#181c24">systems: </text>
+<text x="2107.6" y="1622.0" font-size="20" fill="#181c24">PQC </text>
+<text x="2155.7" y="1622.0" font-size="20" fill="#181c24">key </text>
+<text x="2197.1" y="1622.0" font-size="20" fill="#181c24">establishment </text>
+<text x="1620.0" y="1648.0" font-size="20" fill="#181c24">by </text>
+<text x="1650.9" y="1648.0" font-size="20" fill="#181c24"></text>
+<text x="1650.9" y="1648.0" font-size="20" fill="#181c24" font-weight="bold">31 </text>
+<text x="1685.7" y="1648.0" font-size="20" fill="#181c24" font-weight="bold">Dec </text>
+<text x="1734.7" y="1648.0" font-size="20" fill="#181c24" font-weight="bold">2030</text>
+<text x="1790.3" y="1648.0" font-size="20" fill="#181c24">, </text>
+<text x="1803.0" y="1648.0" font-size="20" fill="#181c24">signatures </text>
+<text x="1914.0" y="1648.0" font-size="20" fill="#181c24">by </text>
+<text x="1944.9" y="1648.0" font-size="20" fill="#181c24"></text>
+<text x="1944.9" y="1648.0" font-size="20" fill="#181c24" font-weight="bold">31 </text>
+<text x="1979.7" y="1648.0" font-size="20" fill="#181c24" font-weight="bold">Dec </text>
+<text x="2028.7" y="1648.0" font-size="20" fill="#181c24" font-weight="bold">2031</text>
+<line x1="655.9" y1="236" x2="655.9" y2="1690" stroke="#c63c3c" stroke-width="3"/>
+<text x="664.9" y="272.0" font-size="18" fill="#c63c3c" text-anchor="start" font-weight="bold">today: 9 Dec 2026</text>
+<text x="48.0" y="1708.0" font-size="18" fill="#6e7684" text-anchor="start">Every date and claim is sourced in the accompanying sources table. Compiled 9 December 2026.</text>
+</svg>
